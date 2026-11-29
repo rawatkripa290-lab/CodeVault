@@ -79,21 +79,7 @@ cd backend
 npm install
 ```
 
-Create a `.env` file inside the backend folder:
-
-```env
-PORT=3000
-MONGO_URI=your_mongodb_connection_string
-JWT_SECRET=your_secret_key
-```
-
-Start the backend:
-
-```bash
-npm start
-```
-
-If your backend uses a different development script, use the corresponding command from its `package.json`.
+Created a `.env` file inside the backend folder to place secret keys.
 
 ### 3. Frontend Setup
 
