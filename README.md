@@ -68,7 +68,7 @@ CodeVault/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/CodeVault.git
+git clone https://github.com/rawatkripa290-lab/CodeVault.git
 cd CodeVault
 ```
 
