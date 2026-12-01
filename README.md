@@ -127,6 +127,16 @@ Never upload your actual `.env` files or expose your database credentials and JW
 
 The main objective of CodeVault is to provide developers with a centralized platform to preserve their technical knowledge, organize programming resources, and build a personal library of reusable code and concepts.
 
+## 🚀 Future Improvements
+
+The following features are planned for CodeVault:
+
+-  Improve search and filtering functionality.
+-  Add better error handling and validation.
+-  Improve the user dashboard.
+-  Add support for more programming languages.
+-  Enhance the user experience and responsiveness.
+
 ## 👨‍💻 Author
 
 **Kripa Rawat**
